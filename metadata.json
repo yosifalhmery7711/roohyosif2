@@ -1,0 +1,12 @@
+{
+  "name": "Remix: 2روح - الحاسبة الذكية",
+  "description": "تطبيق متطور للحسابات الرياضية والبرمجية، تحويل الوحدات، حساب الوزن المثالي، وحل المسائل باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Assistance",
+    "Scientific Calculations",
+    "Unit Conversion"
+  ]
+}
